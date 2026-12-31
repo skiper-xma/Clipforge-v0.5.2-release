@@ -1,0 +1,33 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# User media and generated output
+input/
+output/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test coverage output
+.coverage
+htmlcov/
